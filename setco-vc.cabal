@@ -1,0 +1,29 @@
+cabal-version: 3.0
+name: setco-vc
+version: 0.1.0.0
+build-type: Simple
+
+library
+  exposed-modules:
+      SETCO.VC.Blackboard
+      SETCO.VC.Classification
+      SETCO.VC.Frame
+      SETCO.VC.Kernel
+      SETCO.VC.Orientation
+      SETCO.VC.Record
+      SETCO.VC.Scope
+  hs-source-dirs: src
+  build-depends:
+      base >=4.16 && <5
+  default-language: Haskell2010
+  ghc-options: -Wall
+
+test-suite setco-vc-test
+  type: exitcode-stdio-1.0
+  main-is: Spec.hs
+  hs-source-dirs: test
+  build-depends:
+      base >=4.16 && <5,
+      setco-vc
+  default-language: Haskell2010
+  ghc-options: -Wall
